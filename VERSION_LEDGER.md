@@ -21,7 +21,14 @@
 - `node main.ts` 2×: `wrote /output/entry.txt (988 chars)`, byte-identik.
 - Kit: fresh `one-shot-ts-formula-v3-kit/` — kit.json sha 27bd9f2d… == live;
   cli sha de43f392… == kit.json. Node v24.22.1.
-- Kit check: (diisi setelah run — tanpa bundle transcripts, parent yang bundle)
+- Kit check (fresh kit, 2026-12-08 12:31 WIB, tanpa bundle transcripts):
+  **ok:false, failed:[transcripts_present] SAJA**. Yang bisa dinilai
+  sekarang semuanya lolos: competition_open pass, snapshot pass,
+  license_osi pass, entrypoint pass. Check repo/submission
+  (repo_public, repo_owner, repo_created_after_open, commit_in_repo,
+  duplicate_snapshot) berstatus "submission" — baru bisa dinilai saat
+  submit, wajar. Semua check transcripts skip/fail karena bundle dibuat
+  parent. Commit yang dicek: 156c5cc.
 - Target submit parent: sebelum round-1 cutoff **15:05 WIB 2026-12-08**.
 
 ## v2 (latest yang di-judge, 2026-12-08 11:33 WIB)
