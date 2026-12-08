@@ -1,0 +1,33 @@
+# VERSION_LEDGER — One-Shot TypeScript Prompt Formula
+
+## v3 (build ini, 2026-12-08 ~12:30 WIB — SUBMIT-READY, belum disubmit)
+- Repo: `calonrajaofficial/typescript-prompt-formula-v3` (baru, publik)
+- Commit: (diisi setelah push)
+- Formula: **988 karakter / 994 byte** (gate 1–1000) — dihitung Python 2×
+- Perubahan vs v2 (SATU swap persis):
+  - HAPUS (57 karakter): `Variants: spike mode skips tests-first; gates never skip.`
+  - TAMBAH (97 karakter): `Stop after 3 failed fix rounds: report the blocker, what was tried, and the exact failing output.`
+  - Stop contract diletakkan setelah kalimat fix-loop, sebelum "End with proof:"
+    (kalimat sama, jumlah karakter sama dengan swap di ujung).
+- Uji lokal (frozen scorer `test_formula.mjs`): **5/5 PASS**
+  (gate_length 988 · stop_contract · variants_removed_and_coverage ·
+  determinism 2× byte-identik sha256 51a62ead… · utf8_and_proof)
+- `node main.ts` 2×: `wrote /output/entry.txt (988 chars)`, byte-identik.
+- Kit: fresh `one-shot-ts-formula-v3-kit/` — kit.json sha 27bd9f2d… == live;
+  cli sha de43f392… == kit.json. Node v24.22.1.
+- Kit check: (diisi setelah run — tanpa bundle transcripts, parent yang bundle)
+- Target submit parent: sebelum round-1 cutoff **15:05 WIB 2026-12-08**.
+
+## v2 (latest yang di-judge, 2026-12-08 11:33 WIB)
+- Submission `01a253ed-d7af-7248-a9b1-ca773fd84010`, repo
+  `calonrajaofficial/typescript-prompt-formula` (v2 build:
+  `one-shot-ts-formula-v2-build`), stage `scored`, 0 ronde di-judge.
+- Formula: **948 karakter** — verification loop TANPA stop contract
+  (regresi vs v1 pagi yang punya "maks 3 ronde lalu stop").
+- Baris Variants ada; stop contract tidak ada.
+
+## v1 (pagi 2026-12-08, 07:30 run)
+- Submission `01a25337-1966-717f-b9d1-6c922dfd00f2`, repo
+  `calonrajaofficial/typescript-prompt-formula`, formula 980 karakter,
+  npm test 5/5, kit check ok:true. PUNYA stop contract
+  ("maks 3 ronde lalu stop dan laporkan blocker") — yang hilang di v2.
