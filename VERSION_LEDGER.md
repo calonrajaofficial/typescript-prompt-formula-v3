@@ -2,7 +2,13 @@
 
 ## v3 (build ini, 2026-12-08 ~12:30 WIB — SUBMIT-READY, belum disubmit)
 - Repo: `calonrajaofficial/typescript-prompt-formula-v3` (baru, publik)
-- Commit: (diisi setelah push)
+- Commit lokal: `1f04675` (7 file, 266 insertions) — repo GitHub BELUM
+  dibuat: `create_repository` via konektor GitHub MCP gagal 403
+  "Resource not accessible by integration" (App tidak berhak membuat repo);
+  `gh` tidak login di sesi ini dan SSH GitHub diblokir proxy. PERLU parent:
+  buat repo publik itu (UI GitHub / `gh` sesi parent), lalu push — via
+  `push_files` MCP bila instalasi App mencakup repo baru, atau via `gh`/git
+  sesi parent. Remote SHA diisi setelah push berhasil.
 - Formula: **988 karakter / 994 byte** (gate 1–1000) — dihitung Python 2×
 - Perubahan vs v2 (SATU swap persis):
   - HAPUS (57 karakter): `Variants: spike mode skips tests-first; gates never skip.`
